@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta name="viewport"
+        content="width=device-width,initial-scale=1.0">
+        <title>Skinora | Skincare Guide </title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+<body>
+    <header>
+        <h2>Skinora.</h2>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>              
+            <a href="#quiz">Skin Quiz</a>
+            <a href="#routine">Routine</a>
+            <a href="#shop">Shop</a>
+            <a href="#cart">Cart</a>
+            <a href="#contact">Contact</a>  
+        </nav>
+    </header>
+    <main class ="hero" id="home">
+        <div class="hero-content">
+            <p class="tagline">♡ YOUR DAILY DOSE OF SELF CARE ♡</p>
+            <h1>
+                Love the skin<br>
+                <span> you're in.</span>
+            </h1>
+            <p class="description">
+                Your skin deserves a little extra love.
+                Discover a routine that feels like you.
+            </p>
+            <button>
+                Find Your Skin Type ♡
+            </button>
+        </div>
+        <div class="floating-note">
+                a little glow,<br> a lot of love ♡
+        </div>            
+    </main>
+    <section class="about-section" id="about">
+        <div class="about-content">
+            <p class="about-tag">♡ GET TO KNOW US ♡</p>
+            <h2> Beauty Begins With<br>Healthy Skin.</h2>
+            <p>
+                At Skinora, we believe every skin is beautiful.
+                Our goal is to help you understand your skin and build a simple skincare routine that makes you feel confident.
+            </p>
+            <button onclick="document.getElementById('routine').scrollIntoView({behavior:'smooth'})">
+            Learn More ♡
+            </button>
+        </div>
+        <div class="about-image">
+            <img src="images/about.jpg" alt="Skincare products">
+        </div>
+    </section>
+    <section class="quiz-section" id="quiz">
+
+    <div class="quiz-container">
+
+        <p class="quiz-tag">♡ LET'S KNOW YOUR SKIN ♡</p>
+
+        <h2>Discover Your Skin Type</h2>
+
+        <p class="quiz-description">
+            Answer a few simple questions and discover
+            what your skin might need.
+        </p>
+
+        <form id="skinQuiz">
+
+            <div class="question">
+                <h3>1. How does your skin feel after washing?</h3>
+
+                <label>
+                    <input type="radio" name="q1" value="dry" required>
+                    Tight and dry
+                </label>
+
+                <label>
+                    <input type="radio" name="q1" value="oily">
+                    Oily and shiny
+                </label>
+
+                <label>
+                    <input type="radio" name="q1" value="combination">
+                    Oily in some areas, dry in others
+                </label>
+
+                <label>
+                    <input type="radio" name="q1" value="normal">
+                    Comfortable and balanced
+                </label>
+            </div>
+
+            <div class="question">
+                <h3>2. How does your skin look during the day?</h3>
+
+                <label>
+                    <input type="radio" name="q2" value="dry" required>
+                    Dry or flaky
+                </label>
+
+                <label>
+                    <input type="radio" name="q2" value="oily">
+                    Shiny all over
+                </label>
+
+                <label>
+                    <input type="radio" name="q2" value="combination">
+                    Shiny mostly around nose and forehead
+                </label>
+
+                <label>
+                    <input type="radio" name="q2" value="normal">
+                    Mostly balanced
+                </label>
+            </div>
+
+            <div class="question">
+                <h3>3. Which best describes your skin?</h3>
+
+                <label>
+                    <input type="radio" name="q3" value="dry" required>
+                    Often feels rough or dry
+                </label>
+
+                <label>
+                    <input type="radio" name="q3" value="oily">
+                    Gets oily quite easily
+                </label>
+
+                <label>
+                    <input type="radio" name="q3" value="combination">
+                    Different areas feel different
+                </label>
+
+                <label>
+                    <input type="radio" name="q3" value="normal">
+                    Feels comfortable most of the time
+                </label>
+            </div>
+
+            <button onclick="document.getElementById('quiz').scrollIntoView({behavior:'smooth'})">
+    Find Your Skin Type ♡
+            </button>
+
+        </form>
+
+        <div id="quizResult"></div>
+
+        </div>
+    </section>
+    <section class="products-section" id="routine">
+        <p class="products-tag">♡ YOUR SKINCARE ROUTINE ♡</p>
+        <h2>Skincare Essentials</h2>
+        <p class="products-desc">
+            Simple steps for happy and healthy-looking skin.
+        </p>
+
+        <div class="product-container">
+            <div class="product-card">
+                <img src="images/cleanser.jpg" alt="Cleanser">
+                <h3>Gentle Cleanser</h3>
+                <p>Clean your skin gently and remove daily dirt.</p>
+                <button onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">
+    Explore More ♡
+</button>
+            </div>
+            <div class="product-card">
+                <img src="images/moisturizer.jpg" alt="Moisturizer">
+                <h3>Moisturizer</h3>
+                <p>Keep your skin feeling soft and hydrated.</p>
+                <button onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">
+    Explore More ♡
+</button>
+            </div>
+
+            <div class="product-card">
+                <img src="images/sunscreen.jpg" alt="Sunscreen">
+                <h3>Sunscreen</h3>
+                <p>Help protect your skin from harmful UV rays.</p>
+                <button onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">
+    Explore More ♡
+</button>
+            </div>
+        </div>
+    </section>
+    <section class="contact-section" id="contact">
+
+    <p class="contact-tag">♡ WE'D LOVE TO HEAR FROM YOU ♡</p>
+
+    <h2>Let's Talk Skincare.</h2>
+
+    <p class="contact-desc">
+        Have a question or suggestion? Send us a message!
+    </p>
+
+    <form id="contactForm">
+
+        <input type="text" id="name"
+        placeholder="Your Name" required>
+
+        <input type="email" id="email"
+        placeholder="Your Email" required>
+
+        <textarea id="message"
+        placeholder="Write your message..."
+        required></textarea>
+
+        <button type="submit">Send Message ♡</button>
+
+    </form>
+
+    <p id="contactResult"></p>
+
+</section>
+<section class="shop-section" id="shop">
+
+    <p class="shop-tag">♡ YOUR SKINCARE DESTINATION ♡</p>
+
+    <h2>Shop Your Favourites</h2>
+
+    <p class="shop-desc">
+        Discover skincare picks from your favourite brands
+        and Skinora's own collection.
+    </p>
+
+    <h3 class="category-heading">♡ Popular Brands</h3>
+    <div class="shop-controls">
+
+    <input
+        type="text"
+        id="productSearch"
+        placeholder="Search skincare products..."
+    >
+
+    <select id="categoryFilter">
+        <option value="all">All Products</option>
+        <option value="cleanser">Cleanser</option>
+        <option value="moisturizer">Moisturizer</option>
+        <option value="serum">Serum</option>
+    </select>
+
+</div>
+    <div class="shop-container">
+
+        <!-- REAL BRAND 1 -->
+        <div class="shop-card" data-category="cleanser">
+            <span class="brand-label">CETAPHIL</span>
+            <img src="images/cetaphil.jpg" alt="Cetaphil cleanser">
+            <h3>Gentle Skin Cleanser</h3>
+            <p>Gentle daily cleansing for your skincare routine.</p>
+            <h4>₹399 <small>Demo price</small></h4>
+            <button class="view-details">View Details</button>
+            <button class="add-cart">Add to Cart ♡</button>
+        </div>
+
+        <!-- REAL BRAND 2 -->
+        <div class="shop-card" data-category="moisturizer">
+            <span class="brand-label">MINIMALIST</span>
+            <img src="images/minimalist.jpg" alt="Minimalist moisturizer">
+            <h3>Vitamin B5 Moisturizer</h3>
+            <p>A lightweight moisturizer for daily care.</p>
+            <h4>₹349 <small>Demo price</small></h4>
+            <button class="view-details">View Details</button>
+            <button class="add-cart">Add to Cart ♡</button>
+        </div>
+
+    </div>
+
+    <h3 class="category-heading">♡ Skinora Exclusive Collection</h3>
+
+    <div class="shop-container">
+
+        <!-- SKINORA PRODUCT 1 -->
+        <div class="shop-card" data-category="serum">
+            <span class="brand-label skinora-label">SKINORA</span>
+            <img src="images/skinora-serum.jpg" alt="Skinora serum">
+            <h3>Glow Boost Serum</h3>
+            <p>A simple addition to your skincare routine.</p>
+            <h4>₹499 <small>Demo price</small></h4>
+            <button class="view-details">View Details</button>
+            <button class="add-cart">Add to Cart ♡</button>
+        </div>
+
+        <!-- SKINORA PRODUCT 2 -->
+        <div class="shop-card" data-category="moisturizer">
+            <span class="brand-label skinora-label">SKINORA</span>
+            <img src="images/skinora-moisturizer.jpg" alt="Skinora moisturizer">
+            <h3>Daily Dew Moisturizer</h3>
+            <p>Everyday moisture for soft-feeling skin.</p>
+            <h4>₹399 <small>Demo price</small></h4>
+            <button class="view-details">View Details</button>
+            <button class="add-cart">Add to Cart ♡</button>
+        </div>
+
+    </div>
+
+</section>
+<div id="productModal" class="product-modal">
+
+    <div class="modal-content">
+
+        <button id="closeModal" class="close-modal">×</button>
+
+        <img id="modalImage" src="" alt="Product">
+
+        <h2 id="modalName"></h2>
+
+        <p id="modalDescription"></p>
+
+        <h3 id="modalPrice"></h3>
+
+        <button id="modalAddCart">Add to Cart ♡</button>
+
+    </div>
+
+</div>
+<section class="cart-section" id="cart">
+
+    <h2>My Shopping Cart ♡</h2>
+
+    <div id="cartItems">
+        Your cart is empty.
+    </div>
+
+    <h3 id="cartTotal">Total: ₹0</h3>
+
+    <button id="clearCart">Clear Cart</button>
+
+</section>
+
+<footer class="footer">
+    <h2>Skinora.</h2>
+
+    <p>Love your skin, love yourself. ♡</p>
+
+    <div class="footer-links">
+        <a href="#">Instagram</a>
+        <a href="#about">About</a>
+        <a href="#quiz">Skin Quiz</a>
+    </div>
+
+    <p class="copyright">
+        © 2026 Skinora. All Rights Reserved.
+    </p>
+</footer>
+    <script src="script.js"></script>
+</body>
+</html>
